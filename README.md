@@ -74,7 +74,7 @@
 
 - **GitHub:** [github.com/TrishaMandal276](https://github.com/TrishaMandal276)
 - **Email:** trishamandal0207@gmail.com
-- **LinkedIn:** linkedin.com/in/trisha-mandal-1bb9513b0
+- **LinkedIn:** https://linkedin.com/in/trisha-mandal-1bb9513b0
 <div align="center">
 
 *"Learn continuously. Build consistently. Improve every day."*
