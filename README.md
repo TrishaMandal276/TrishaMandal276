@@ -74,8 +74,7 @@
 
 - **GitHub:** [github.com/TrishaMandal276](https://github.com/TrishaMandal276)
 - **Email:** trishamandal0207@gmail.com
-- **LinkedIn:** *(Replace `YOUR-LINKEDIN-HANDLE` in the badge above with your actual profile link)*
-
+- **LinkedIn:** linkedin.com/in/trisha-mandal-1bb9513b0
 <div align="center">
 
 *"Learn continuously. Build consistently. Improve every day."*
