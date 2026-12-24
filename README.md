@@ -81,6 +81,15 @@ Highlights:
 - Learning Git, GitHub workflows, and collaborative software development.
 
 ---
+### 🏅 Achievements
+- 🎓 Achieved a first-year YGPA of 7.34/10
+---
+
+### 📌 Areas of Interest
+Artificial Intelligence and Machine Learning
+Software Development
+Data Analysis and Visualization
+Computer Vision
 
 ### 🤝 Let's Connect
 
