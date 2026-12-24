@@ -34,18 +34,18 @@
 ### 🚀 Featured Projects
 
 <div align="center">
-  ChaHisab — Tea Garden Wage Management System
+🌿 ChaHisab — Tea Garden Wage Management System
 
 ChaHisab is a practical Python-based management project designed to track and calculate worker wages for tea garden operations. It organizes daily attendance, leaf-plucking weights, and pay rules into a straightforward workflow to help reduce manual calculation errors and simplify record-keeping.
 
 Highlights:
 
--Worker profile and attendance management
--Daily tea leaf weight and output logging
--Automated wage calculation based on configurable rates
--Clear breakdown of total earnings and deductions
--Structured record storage and retrieval (file/CSV-based)
--Simple, user-friendly Python interface for everyday use
+- Worker profile and attendance management
+- Daily tea leaf weight and output logging
+- Automated wage calculation based on configurable rates
+- Clear breakdown of total earnings and deductions
+- Structured record storage and retrieval (file/CSV-based)
+- Simple, user-friendly Python interface for everyday use
 
 | 🍵 **ChaHisab** |
 | :---: |
